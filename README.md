@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/ai-harness-banner.svg" alt="AI Harness" width="100%" />
+  <img src="assets/project-house-hero.webp" alt="AI Harness" width="100%" />
 </p>
 
 # Outcome OS — AI Harness
